@@ -1,0 +1,7 @@
+# Credenciales reales del WiFi (una por carpeta de dispositivo).
+# La plantilla config_wifi.example.py SI se sube.
+config_wifi.py
+
+# Cache de Python
+__pycache__/
+*.pyc
